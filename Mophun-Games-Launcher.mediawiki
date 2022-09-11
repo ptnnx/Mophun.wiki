@@ -1,0 +1,355 @@
+
+'''Mophun Game Launcher''' is a Mophun emulator created and signed by BinPDA. Do not play Mophun 2D games, only compatible with 13 games (+2 additional games with 176x208 resolution) and Worms World Party (standalone port), all of which use the 3D engine. All 16 games released for Symbian OS. 
+
+==Overview==
+There are two versions of Mophun:<br/>
+- <span style="font-size: 250%; font-weight: 400; color: #000000; -webkit-text-stroke-width: 0.5px; -webkit-text-stroke-color: black;">2D</span> for low-end handsets (Sony Ericsson T3xx / T6xx).<br/>
+- <span style="font-size: 250%; font-weight: 400; color: #000000; -webkit-text-stroke-width: 0.5px; -webkit-text-stroke-color: black;">3D</span> for high-end handsets (Symbian OS UIQ/S60 with N-Gage, Archos GMINI 4xx, Gizmondo and Windows Mobile). 
+--------------------------
+<span style="font-size: 100%; font-weight: 400; color: #000000; -webkit-text-stroke-width: 0.5px; -webkit-text-stroke-color: black;">Mophun 3D</span> was introduced and released in May 5, 2003 with 3D graphics, sounds and multiplayer (via Bluetooth, Wi-Fi, GPRS and IR technology). Mophun 3D have its own 3D API and come as a comprehensive SDK package with its own 3D graphics routines optimized for each type of mobile device.
+The mophun 3D API is very similar to the OpenGL-ES standard, which is again intended mainly for mobile devices. Mophun 3D directly support optimized light sources, texture mapping and shadow work for 3D graphics, as well as object collision detection and Z-buffering. Mophun 3D have its own sound interface. The Sound API directly support WAVE (WAV), ADPCM and other currently the most widely used audio formats. Mophun 3D include native support for the infrared port and serial cable, and native Bluetooth support.
+
+==Download==
+{| class="wikitable"
+|-
+! Package(s)
+! Language
+! Support OS
+|-
+| <b>[https://www.mediafire.com/file/xdsunfacpvy20n2/Mophun+Games+Launcher+++Game+For+EKA2L1+Android.zip/file Mophun Games Launcher 1.01] <small>(Recommended)</small></b>
+| <b>English</b>
+| <b>S60v3/5
+|-
+| [https://profismart.org/f-11029.php Mophun Emulator N-Series Edition]
+| Russian
+| N-Series (S60v1)
+|-
+| [https://archive.org/download/mophun-collection/Emulators/Mophun_Games_Launcher_for_Symbian.rar/Mophun%20%5BEmulator%20Packs%5D%2FN-Series%2Fmophun_blaze_emulator_N90.sis Mophun Emulator N90 Special Edition]
+| English
+| N-Series (S60v1)
+|-
+| [https://archive.org/download/mophun-collection/Emulators/Mophun_Games_Launcher_for_Symbian.rar/Mophun%20%5BEmulator%20Packs%5D%2FUnsigned%2Fmophun_games_launcher_1.0.4_unsigned.sis Mophun Games Launcher 1.0.4 unsigned]
+| English
+| UIQ
+|-
+| [https://archive.org/download/mophun-collection/Emulators/Mophun_Games_Launcher_for_Symbian.rar/Mophun%20%5BEmulator%20Packs%5D%2FUnsigned%2Fmophun_games_pack_2008-unsigned.sis Mophun Games Launcher 2008 unsigned]
+| English
+| UIQ
+|-
+| [https://archive.org/download/mophun-collection/Emulators/Mophun_Games_Launcher_for_Symbian.rar/Mophun%20%5BEmulator%20Packs%5D%2FUIQ3%2FMophun_No_Games_Unsigned.SIS Mophun Games Launcher unsigned] with [https://archive.org/download/mophun-collection/Emulators/Mophun_Games_Launcher_for_Symbian.rar/Mophun%20%5BEmulator%20Packs%5D%2FUIQ3%2Fwormswp_Unsigned.sis WWP]
+| English
+| UIQ
+|}
+
+==Features==
+
+- Quick and easy UI
+
+- Ability to quick load the last game
+you played by running.
+
+- “Last G” from the menu.
+
+- Have multiple games installed.
+
+- Sounds supported
+
+- Added support for Symbian OS 9.2
+
+- Added icons for games
+
+- Added the ability to install / remove (add/delete) games from the program itself
+
+- Added item "About the game"
+
+==How to play via EKA2L1==
+1). Install the "<b>5320 XpressMusic</b>" (SYM.ROM and SYM.RPKG) through ROM dump on EKA2L1<br/>
+2). Install the <b>Mophun Games Launcher 1.01.sis</b><br/>
+3). Games:<br/>
+→ A). If games are not as .sis format, then put the <code>.mpn</code> games in: <code>E/Data/MP/F0001092/</code><br/>
+4). Open the emulator and play.
+
+==List of Mophun 3D supported devices==
+{|class="wikitable mw-sortable" width="600px"
+|-
+|<b>Devices / Mobiles</b>
+|<b>Models</b>
+|-
+|<i>Symbian OS</i>
+|All Nokia (S60 with N-Gage)<br/>All Sony Ericsson (UIQ.x - 6 & up) such as P800 / P802 / P900 / P908 / P910 (P910i)<br/>Motorola A920 / A925 / A1000<br/>Siemens SX1<br/>SendoX
+|-
+|<i>Windows Mobile (Pocket PC)</i>
+|GameTrac Gizmondo<br/>All Windows Mobile Smartphones running at a resolution:<br/>176x220 (VGA)<br/>240x320 (QVGA)
+|-
+|<i>Archos</i>
+|GMINI 400<br/>GMINI 402 (GMINI 402 Camcorder)<br/>PMA400 / PMA430<br/>AV700 (AV700TV)
+|}
+
+==List of Mophun 3D Games==
+{|class="wikitable mw-sortable" width="100px"
+! class=sortable | Title
+! class=sortable | Code Name<br><small>(.mpn)</small>
+! class=sortable | Release Date
+! class=sortable | Developer
+! class=sortable | Publisher
+! class=sortable | Genre(s)
+! class=sortable | Service<br/><small>(Multiplayer)</small>
+! class=sortable | Version(s)
+! class=sortable | Language(s)
+! class=sortable | Resolution<br>* S60v1<br/>* S60v3<br/>* S60v5
+! class=sortable | Description
+! class=sortable | SIS (signed)
+! class=sortable | J2ME port
+! class=sortable | Ref.
+|-
+!colspan="14"|Included
+|-
+| Anarchy Boxing 3D
+| Boxing3D
+| 2005
+| Anarchy Games & Mah-Kolor Games
+| Synergenix Interactive AB
+| Sports (Boxing)
+| Bluetooth
+| 1.60
+| Multi
+| 176x208<br/>240x320<br/>352x416
+|
+|
+| —
+| [https://web.archive.org/web/20070811132335/http://www.synergenix.se/anarchyboxing/index.htm]
+|-
+| Carmageddon 3D <small>(PC/Console port)</small>
+| Carmageddon3D
+| 2005
+| KAMPO Interactive
+| Synergenix Interactive AB<br/>Kayak Interactive<br/>Eidos Interactive<br/>SCi Games Ltd.
+| Racing
+| Bluetooth
+| 1.0.7
+| Multi
+| 176x208<br/>240x320<br/>352x416
+|
+| BodyZ (For S60v3/5)<br/>1upus (For S60v1 with N-Gage/SX1)
+| 2D
+| [https://web.archive.org/web/20070810115202/http://www.synergenix.se/carmageddon/index.htm]<br/>[https://web.archive.org/web/20080115070843/http://www.kampointeractive.com/products.html]
+|-
+| Fatal Arena 3D
+| fa3d
+| 2005
+| Progressive Media ApS
+| Synergenix Interactive AB
+| Fighting
+| Bluetooth
+| 1.22
+| English
+| 176x208<br/>240x320<br/>352x416
+|
+|
+| —
+| [https://web.archive.org/web/20070812121913/http://www.synergenix.se/fatalarena/index.htm]<br/>[https://web.archive.org/web/20070208190754/http://www.progressivemedia.dk/games/fatalarena]
+|-
+| Football Pro Contest 3D
+| FootballPro
+| 2005
+| Big Red Games Ltd.<br/>Qube
+| Synergenix Interactive AB<br/>Kayak Interactive
+| Sports (Football)
+| —
+| 1.0.4
+| Multi
+| 176x208<br/>240x320<br/>352x416
+|
+|
+| —
+| [https://web.archive.org/web/20070811011214/http://www.synergenix.se/footballprocontest/index.htm]
+|-
+| Golf Pro Contest 3D
+| GolfProContest
+| 2005
+| Touche<br/>RABARBRA
+| Synergenix Interactive AB
+| Sports (Golf)
+| —
+| 1.0
+| English
+| 176x208<br/>240x320<br/>352x416
+| Some backgrounds are 176x208
+|
+| 3D
+| [https://web.archive.org/web/20070812232950/http://www.synergenix.se/golfprocontest/index.htm]
+|-
+| Golf Pro Contest 2 3D
+| GolfProContest2
+| 2006
+| Two Tribes B.V.
+| Synergenix Interactive AB<br/>Kayak Interactive
+| Sports (Golf)
+| Wi-Fi / GPRS (3G Network)
+| 1.0.3
+| Multi
+| 176x208<br/>240x320<br/>352x416
+|
+| daddyfatsax (For S60v3)
+| 3D
+| [https://web.archive.org/web/20070720232020/http://www.synergenix.se/golfprocontest2/index.htm]<br/>[https://web.archive.org/web/20070623082115/http://www.twotribes.com/default.asp?page=projects&subpage=detail&ProjectID=20]
+|-
+| Joe’s Treasure Quest 3D
+| JoesTreasureQuest3D
+| 2005
+| KAMPO Interactive
+| Synergenix Interactive AB
+| Platformer, Maze
+| —
+| 1.0
+| Multi
+| 176x208<br/>240x320<br/>352x416
+|
+|
+| —
+| [https://web.archive.org/web/20070810115454/http://www.synergenix.se/joestreasurequest/index.htm]<br/>[https://web.archive.org/web/20080115070843/http://www.kampointeractive.com/products.html]
+|-
+| Lock ‘N Load: Combat Arena
+| ArenaTMN
+| 2005
+| Synergenix Interactive AB
+| Blaze (formerly Synergenix Interactive AB)
+| First Person Shooter, RPG
+| Bluetooth / Wi-Fi / GPRS (3G Network)
+| 1.20.0
+| English
+| 176x208<br/>240x320<br/>352x416
+| Only multiplayer mode
+|
+| 2D
+| [https://web.archive.org/web/20070812210353/http://www.synergenix.se/locknloadcombatarena/index.htm]
+|-
+| Lock ‘N Load: Rise of War
+| LocknLoad
+| 2005
+| Synergenix Interactive AB
+| Blaze (formerly Synergenix Interactive AB)
+| First Person Shooter, RPG
+| —
+| 1.01
+| English
+| 176x208<br/>240x320<br/>352x416
+| Similar to Wolfenstein 3D
+|
+| 2D
+| [https://web.archive.org/web/20070813041650/http://www.synergenix.se/locknloadriseofwar/index.htm]
+|-
+| Lock ‘N Load 2
+| Exile
+| 2006
+| Blaze (formerly Synergenix Interactive AB)
+| Blaze (formerly Synergenix Interactive AB)
+| First Person Shooter, RPG
+| Bluetooth / Online
+| 0.9.0 Beta, 1.20
+| Multi
+| 176x208<br/>240x320<br/>352x416
+|
+| BodyZ (1.20 For S60v3/5)<br/>BinPDA (For S60v1/2/3)
+| —
+| [https://web.archive.org/web/20070902155447/http://www.synergenix.se/locknload2/index.htm]
+|-
+| Martial Arts 3D
+| ma3d
+| 2005
+| Wireless Dreams
+| Synergenix Interactive AB
+| Fighting
+| Bluetooth
+| 1.0
+| Multi
+| 176x208<br/>240x320<br/>352x416
+|
+|
+| —
+| [https://web.archive.org/web/20070812210347/http://www.synergenix.se/martialarts/index.htm]
+|-
+| Rally Pro Contest 3D
+| RallyProContest
+| 2005
+| Synergenix Interactive AB
+| Synergenix Interactive AB
+| Racing
+| Bluetooth
+| 1.31
+| Multi
+| 176x208<br/>240x320<br/>352x416
+|
+| BinPDA (For S60v1/2)
+| 3D
+| [https://web.archive.org/web/20070810051307/http://www.synergenix.se/rallyprocontest/index.htm]
+|-
+| [[The Da Vinci Code 3D]]
+| DVC
+| 2006
+| SouthEnd Interactive AB<br/>Columbia Pictures Industries, Inc.
+| Blaze (formerly Synergenix Interactive AB)
+| Quest, Mystery, Adventure
+| —
+| 1.0.2
+| English
+| 176x208<br/>240x320<br/>352x416
+|
+| BodyZ (For S60v3/5)
+| 2D
+| [https://web.archive.org/web/20070827215237/http://www.synergenix.se/dvc3d/index.htm]<br/>[https://web.archive.org/web/20081001093520/http://www.southend.se/games/davincicode3d/index.php]
+|-
+!colspan="14"|Standalone
+|-
+| [[Worms World Party]] <small><br/>(N-Gage Port)</small>
+| wormsworldparty
+| 2005
+| Paragon Five<br/>Two Tribes B.V.
+| Team17 Software Limited<br/>Blaze (formerly Synergenix Interactive AB)
+| Turn based Strategy, Casual
+| Online?
+| 1.0
+| Multi
+| 176x208<br/>240x320<br/>352x416
+|
+| BodyZ (For S60v3/5)
+| —
+| [https://web.archive.org/web/20070901175205/http://www.synergenix.se/worms/index.htm]
+|-
+! colspan="14"|Not included
+|-
+| American Racing 3D
+| american3d
+| 2005
+| MH Games
+| Synergenix Crew
+| Racing
+| Bluetooth & IR
+| 1.1, 1.01
+| English
+| 176x208
+|
+| 1.01 Cracked by SMPDA
+| —
+|
+|-
+| Heli Attack 2
+| heliattack2
+| 2005
+| Maratron, CH Studio & SquareCircleCo<br/>Synergenix Interactive AB
+| Maratron, CH Studio & SquareCircleCo
+| Shooter
+| —
+| 1.01
+| English
+| 176x208
+|
+|
+| —
+| [https://web.archive.org/web/20070810051640/http://www.synergenix.se/heliattack2/index.htm]
+|}
+
+<b>Note:</b><br/>
+1). Worms World Party do not work with launcher, it's standalone port.
+
+2). Not included games only work with rename the new game to the same name as one of the games in the folder. Then replace the old game with a new one and it will be possible to play.
